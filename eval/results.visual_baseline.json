@@ -1,0 +1,667 @@
+{
+  "summary": {
+    "clip_image": {
+      "recall_at_1": 0.16666666666666666,
+      "recall_at_5": 0.5833333333333334,
+      "recall_at_10": 0.75
+    },
+    "clip_caption": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.3333333333333333,
+      "recall_at_10": 0.4166666666666667
+    },
+    "clip_image_bm25": {
+      "recall_at_1": 0.5,
+      "recall_at_5": 0.9166666666666666,
+      "recall_at_10": 1.0
+    }
+  },
+  "alpha": 0.1,
+  "rows": [
+    {
+      "qid": "er_001",
+      "gold": [
+        "PMC13046165_fig_2",
+        "PMC13046165_fig_3"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13644732_fig_4",
+        "PMC13046165_fig_4",
+        "PMC13650502_fig_2",
+        "PMC13046165_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13279810_fig_4",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_5"
+      ],
+      "clip_caption": [
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_3",
+        "PMC13644732_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13046165_fig_4",
+        "PMC13650502_fig_4"
+      ],
+      "clip_image_bm25": [
+        "PMC13046165_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13046165_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13279810_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_2",
+        "PMC13279810_fig_2"
+      ]
+    },
+    {
+      "qid": "er_002",
+      "gold": [
+        "PMC13382390_fig_3"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13046165_fig_4",
+        "PMC13421894_fig_2",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_5",
+        "PMC13382390_fig_4",
+        "PMC13382390_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13421894_fig_3"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_3",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_6",
+        "PMC13644732_fig_5",
+        "PMC13650502_fig_2",
+        "PMC13046165_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13382390_fig_4",
+        "PMC13382390_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13382390_fig_5",
+        "PMC13382390_fig_1",
+        "PMC13421894_fig_2",
+        "PMC13046165_fig_3",
+        "PMC13650502_fig_8",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_7"
+      ]
+    },
+    {
+      "qid": "er_003",
+      "gold": [
+        "PMC13382390_fig_4"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_5",
+        "PMC13382390_fig_4",
+        "PMC13279810_fig_3",
+        "PMC13650502_fig_4",
+        "PMC13382390_fig_2",
+        "PMC13421894_fig_5",
+        "PMC13644732_fig_2"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_3",
+        "PMC13650502_fig_6",
+        "PMC13046165_fig_2"
+      ],
+      "clip_image_bm25": [
+        "PMC13382390_fig_4",
+        "PMC13382390_fig_3",
+        "PMC13279810_fig_2",
+        "PMC13382390_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13279810_fig_5",
+        "PMC13279810_fig_4"
+      ]
+    },
+    {
+      "qid": "er_004",
+      "gold": [
+        "PMC13650502_fig_3"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_6",
+        "PMC13644732_fig_4",
+        "PMC13650502_fig_2",
+        "PMC13421894_fig_4",
+        "PMC13046165_fig_1",
+        "PMC13421894_fig_2",
+        "PMC13279810_fig_4",
+        "PMC13650502_fig_1",
+        "PMC13382390_fig_5",
+        "PMC13046165_fig_3"
+      ],
+      "clip_caption": [
+        "PMC13046165_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_3",
+        "PMC13650502_fig_6",
+        "PMC13046165_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13650502_fig_2",
+        "PMC13644732_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13421894_fig_2",
+        "PMC13650502_fig_8",
+        "PMC13421894_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13650502_fig_2",
+        "PMC13650502_fig_6",
+        "PMC13650502_fig_4",
+        "PMC13421894_fig_3",
+        "PMC13650502_fig_3",
+        "PMC13421894_fig_4"
+      ]
+    },
+    {
+      "qid": "er_005",
+      "gold": [
+        "PMC13650502_fig_7"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13279810_fig_4",
+        "PMC13046165_fig_3",
+        "PMC13644732_fig_4",
+        "PMC13046165_fig_1",
+        "PMC13421894_fig_6",
+        "PMC13046165_fig_2",
+        "PMC13421894_fig_1",
+        "PMC13279810_fig_3",
+        "PMC13650502_fig_2",
+        "PMC13421894_fig_4"
+      ],
+      "clip_caption": [
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_2",
+        "PMC13644732_fig_3",
+        "PMC13046165_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_3",
+        "PMC13650502_fig_6"
+      ],
+      "clip_image_bm25": [
+        "PMC13650502_fig_7",
+        "PMC13421894_fig_5",
+        "PMC13650502_fig_5",
+        "PMC13421894_fig_2",
+        "PMC13650502_fig_2",
+        "PMC13650502_fig_1",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_4",
+        "PMC13279810_fig_6",
+        "PMC13644732_fig_2"
+      ]
+    },
+    {
+      "qid": "er_006",
+      "gold": [
+        "PMC13279810_fig_2"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13644732_fig_4",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13382390_fig_1",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13650502_fig_2",
+        "PMC13644732_fig_2",
+        "PMC13421894_fig_1",
+        "PMC13650502_fig_1"
+      ],
+      "clip_caption": [
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13046165_fig_3",
+        "PMC13650502_fig_4",
+        "PMC13046165_fig_2",
+        "PMC13644732_fig_2",
+        "PMC13650502_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13279810_fig_4",
+        "PMC13279810_fig_2",
+        "PMC13279810_fig_1",
+        "PMC13279810_fig_3",
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_5",
+        "PMC13279810_fig_6",
+        "PMC13279810_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4"
+      ]
+    },
+    {
+      "qid": "er_007",
+      "gold": [
+        "PMC13279810_fig_5",
+        "PMC13279810_fig_6"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13279810_fig_5",
+        "PMC13279810_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13046165_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13650502_fig_4",
+        "PMC13421894_fig_3",
+        "PMC13644732_fig_2"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_2",
+        "PMC13650502_fig_6",
+        "PMC13644732_fig_2",
+        "PMC13650502_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13421894_fig_2",
+        "PMC13382390_fig_5",
+        "PMC13279810_fig_5",
+        "PMC13650502_fig_2",
+        "PMC13279810_fig_6",
+        "PMC13650502_fig_1",
+        "PMC13421894_fig_5",
+        "PMC13279810_fig_3",
+        "PMC13650502_fig_8",
+        "PMC13650502_fig_7"
+      ]
+    },
+    {
+      "qid": "er_008",
+      "gold": [
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_3"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_2",
+        "PMC13046165_fig_4",
+        "PMC13279810_fig_3",
+        "PMC13279810_fig_5",
+        "PMC13421894_fig_3",
+        "PMC13382390_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13382390_fig_4"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_5",
+        "PMC13650502_fig_4",
+        "PMC13046165_fig_3",
+        "PMC13650502_fig_2",
+        "PMC13650502_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_3",
+        "PMC13650502_fig_1",
+        "PMC13421894_fig_6",
+        "PMC13382390_fig_2",
+        "PMC13382390_fig_3",
+        "PMC13644732_fig_2",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_5"
+      ]
+    },
+    {
+      "qid": "er_009",
+      "gold": [
+        "PMC13421894_fig_5",
+        "PMC13421894_fig_6"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13279810_fig_5",
+        "PMC13382390_fig_4",
+        "PMC13382390_fig_3",
+        "PMC13421894_fig_3",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13421894_fig_2",
+        "PMC13650502_fig_4"
+      ],
+      "clip_caption": [
+        "PMC13421894_fig_1",
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13650502_fig_4",
+        "PMC13046165_fig_1",
+        "PMC13046165_fig_3",
+        "PMC13650502_fig_3",
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_5",
+        "PMC13650502_fig_6"
+      ],
+      "clip_image_bm25": [
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_5",
+        "PMC13421894_fig_3",
+        "PMC13279810_fig_3",
+        "PMC13421894_fig_1",
+        "PMC13279810_fig_5",
+        "PMC13644732_fig_4",
+        "PMC13650502_fig_2"
+      ]
+    },
+    {
+      "qid": "er_010",
+      "gold": [
+        "PMC13421894_fig_3",
+        "PMC13421894_fig_5"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13382390_fig_5",
+        "PMC13382390_fig_4",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13650502_fig_6",
+        "PMC13421894_fig_6",
+        "PMC13382390_fig_3",
+        "PMC13650502_fig_4",
+        "PMC13421894_fig_3",
+        "PMC13650502_fig_5"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13421894_fig_1",
+        "PMC13644732_fig_5",
+        "PMC13650502_fig_4",
+        "PMC13046165_fig_3",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_2",
+        "PMC13650502_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_3",
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_1",
+        "PMC13382390_fig_5",
+        "PMC13279810_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13279810_fig_5"
+      ]
+    },
+    {
+      "qid": "er_011",
+      "gold": [
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_3"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13644732_fig_4",
+        "PMC13644732_fig_3",
+        "PMC13421894_fig_4",
+        "PMC13644732_fig_2",
+        "PMC13279810_fig_3",
+        "PMC13421894_fig_6",
+        "PMC13382390_fig_4",
+        "PMC13644732_fig_5",
+        "PMC13382390_fig_5",
+        "PMC13382390_fig_2"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13650502_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_4",
+        "PMC13650502_fig_4",
+        "PMC13382390_fig_4",
+        "PMC13650502_fig_2"
+      ],
+      "clip_image_bm25": [
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_4",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_1",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_5",
+        "PMC13650502_fig_2",
+        "PMC13421894_fig_3"
+      ]
+    },
+    {
+      "qid": "er_012",
+      "gold": [
+        "PMC13644732_fig_5"
+      ],
+      "answerable": true,
+      "clip_image": [
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_1",
+        "PMC13644732_fig_4",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_4",
+        "PMC13421894_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13644732_fig_3",
+        "PMC13382390_fig_2"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_4",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_6",
+        "PMC13650502_fig_3"
+      ],
+      "clip_image_bm25": [
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_1",
+        "PMC13644732_fig_4",
+        "PMC13644732_fig_3",
+        "PMC13382390_fig_5",
+        "PMC13279810_fig_3",
+        "PMC13382390_fig_4",
+        "PMC13421894_fig_5",
+        "PMC13046165_fig_3"
+      ]
+    },
+    {
+      "qid": "er_013",
+      "gold": [],
+      "answerable": false,
+      "clip_image": [
+        "PMC13046165_fig_2",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13650502_fig_2",
+        "PMC13279810_fig_4",
+        "PMC13046165_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13382390_fig_5",
+        "PMC13650502_fig_7",
+        "PMC13421894_fig_4"
+      ],
+      "clip_caption": [
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13650502_fig_5",
+        "PMC13644732_fig_5",
+        "PMC13046165_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13644732_fig_2",
+        "PMC13046165_fig_4",
+        "PMC13650502_fig_4"
+      ],
+      "clip_image_bm25": [
+        "PMC13279810_fig_6",
+        "PMC13046165_fig_3",
+        "PMC13279810_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_2",
+        "PMC13279810_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13279810_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13046165_fig_1"
+      ]
+    },
+    {
+      "qid": "er_014",
+      "gold": [],
+      "answerable": false,
+      "clip_image": [
+        "PMC13644732_fig_5",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_6",
+        "PMC13644732_fig_2",
+        "PMC13421894_fig_3",
+        "PMC13650502_fig_6",
+        "PMC13644732_fig_4",
+        "PMC13650502_fig_4",
+        "PMC13382390_fig_2",
+        "PMC13421894_fig_5"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13046165_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_2",
+        "PMC13650502_fig_6",
+        "PMC13046165_fig_3",
+        "PMC13650502_fig_3",
+        "PMC13650502_fig_4",
+        "PMC13421894_fig_1",
+        "PMC13046165_fig_4"
+      ],
+      "clip_image_bm25": [
+        "PMC13279810_fig_4",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_4",
+        "PMC13421894_fig_6",
+        "PMC13279810_fig_5",
+        "PMC13279810_fig_2",
+        "PMC13279810_fig_6",
+        "PMC13279810_fig_3",
+        "PMC13046165_fig_2",
+        "PMC13421894_fig_3"
+      ]
+    },
+    {
+      "qid": "er_015",
+      "gold": [],
+      "answerable": false,
+      "clip_image": [
+        "PMC13046165_fig_4",
+        "PMC13644732_fig_4",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_5",
+        "PMC13279810_fig_3",
+        "PMC13644732_fig_2",
+        "PMC13421894_fig_6",
+        "PMC13421894_fig_4",
+        "PMC13279810_fig_5",
+        "PMC13046165_fig_3"
+      ],
+      "clip_caption": [
+        "PMC13644732_fig_1",
+        "PMC13650502_fig_5",
+        "PMC13046165_fig_1",
+        "PMC13644732_fig_3",
+        "PMC13644732_fig_5",
+        "PMC13644732_fig_2",
+        "PMC13650502_fig_4",
+        "PMC13650502_fig_6",
+        "PMC13650502_fig_3",
+        "PMC13650502_fig_2"
+      ],
+      "clip_image_bm25": [
+        "PMC13279810_fig_3",
+        "PMC13279810_fig_6",
+        "PMC13279810_fig_2",
+        "PMC13382390_fig_4",
+        "PMC13382390_fig_3",
+        "PMC13382390_fig_2",
+        "PMC13650502_fig_8",
+        "PMC13650502_fig_7",
+        "PMC13382390_fig_5",
+        "PMC13421894_fig_2"
+      ]
+    }
+  ]
+}

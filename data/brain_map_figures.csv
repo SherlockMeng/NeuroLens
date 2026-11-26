@@ -1,0 +1,24 @@
+figure_id,paper_id,label,notes
+PMC13046165_fig_2,PMC13046165,Fig 2,gradient-space activation maps
+PMC13046165_fig_3,PMC13046165,Fig 3,Gradient 1 brain map and individual differences
+PMC13046165_fig_4,PMC13046165,Fig 4,Neurosynth covariate map and Gradient 1 map
+PMC13382390_fig_2,PMC13382390,Fig. 2,negative > neutral activation map
+PMC13382390_fig_3,PMC13382390,Fig. 3,reappraisal > look-negative activation map
+PMC13382390_fig_4,PMC13382390,Fig. 4,caregiver vs stranger activation map
+PMC13382390_fig_5,PMC13382390,Fig. 5,amygdala functional connectivity map
+PMC13650502_fig_3,PMC13650502,FIGURE 3,down-regulation activation map
+PMC13650502_fig_4,PMC13650502,FIGURE 4,up-regulation activation map
+PMC13650502_fig_5,PMC13650502,FIGURE 5,conjunction-null map
+PMC13650502_fig_6,PMC13650502,FIGURE 6,down vs up differential map
+PMC13650502_fig_7,PMC13650502,FIGURE 7,down-regulation gPPI map
+PMC13650502_fig_8,PMC13650502,FIGURE 8,up-regulation PPI map
+PMC13279810_fig_2,PMC13279810,Fig. 2,ReappNeg > LookNeg task-validation map
+PMC13279810_fig_3,PMC13279810,Fig. 3,whole-brain functional maps
+PMC13279810_fig_5,PMC13279810,Fig. 5,voxel-to-voxel connectivity visualization
+PMC13279810_fig_6,PMC13279810,Fig. 6,seed-to-voxel connectivity visualization
+PMC13421894_fig_2,PMC13421894,Figure 2,whole-brain permit-negative activation maps
+PMC13421894_fig_3,PMC13421894,Figure 3,group-comparison brain surfaces
+PMC13421894_fig_5,PMC13421894,Figure 5,up/down-regulation activation maps
+PMC13644732_fig_2,PMC13644732,Figure 2,React and Reappraise activation maps
+PMC13644732_fig_3,PMC13644732,Figure 3,between-condition activation maps
+PMC13644732_fig_5,PMC13644732,Figure 5,brain-behavior correlation maps

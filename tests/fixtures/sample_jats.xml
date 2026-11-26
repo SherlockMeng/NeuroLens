@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns="http://jats.nlm.nih.gov/ns/archiving/1.0/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <front>
+    <article-meta>
+      <title-group>
+        <article-title>Hippocampal activation during virtual navigation</article-title>
+      </title-group>
+      <pub-date>
+        <year>2024</year>
+      </pub-date>
+      <article-id pub-id-type="pmc">PMC1234567</article-id>
+      <article-id pub-id-type="doi">10.1234/neurolens.test</article-id>
+      <permissions>
+        <license>
+          <license-p>CC BY 4.0</license-p>
+        </license>
+      </permissions>
+    </article-meta>
+  </front>
+  <body>
+    <sec>
+      <p>Participants navigated a virtual maze while undergoing fMRI.</p>
+      <fig id="fig1">
+        <label>1</label>
+        <caption>
+          <p>Hippocampal activation during virtual navigation versus a fixation baseline.</p>
+        </caption>
+        <graphic xlink:href="fig1.jpg"/>
+      </fig>
+    </sec>
+  </body>
+</article>

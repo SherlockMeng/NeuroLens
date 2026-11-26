@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.venv/
+models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Local data: do not publish paper text, images, OCR, panels, or indexes.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/index/*
+!data/index/.gitkeep
+
+# Generated VLM answers and local layout iterations
+eval/answers.*
+docs/architecture-latest*
+docs/versions/
+
+# Model / API outputs
+outputs/
+*.log

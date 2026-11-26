@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#5d564b"/>
+    </marker>
+    <marker id="arrow-hot" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#f04b23"/>
+    </marker>
+    <style>
+      .title{font-family:"Songti SC","Iowan Old Style",serif;font-size:38px;font-weight:600;fill:#171512}
+      .subtitle{font-family:"Avenir Next","PingFang SC",sans-serif;font-size:15px;fill:#6f685b}
+      .panel-title{font-family:"SFMono-Regular",Menlo,monospace;font-size:12px;letter-spacing:1.6px;fill:#6f685b}
+      .section{font-family:"SFMono-Regular",Menlo,monospace;font-size:10px;letter-spacing:1.2px;fill:#a09686}
+      .box{fill:#fffaf0;stroke:#171512;stroke-opacity:.22;stroke-width:1.2}
+      .box-hot{fill:#fff1e8;stroke:#f04b23;stroke-width:1.2}
+      .box-dark{fill:#171512;stroke:#171512}
+      .label{font-family:"Avenir Next","PingFang SC",sans-serif;font-size:15px;font-weight:600;fill:#171512}
+      .label-light{font-family:"Avenir Next","PingFang SC",sans-serif;font-size:15px;font-weight:600;fill:#f7f3e9}
+      .small{font-family:"Avenir Next","PingFang SC",sans-serif;font-size:11.5px;fill:#6f685b}
+      .small-light{font-family:"Avenir Next","PingFang SC",sans-serif;font-size:11.5px;fill:#bcb3a3}
+      .mono{font-family:"SFMono-Regular",Menlo,monospace;font-size:10.5px;fill:#6f685b}
+      .flow{fill:none;stroke:#5d564b;stroke-opacity:.55;stroke-width:1.4;marker-end:url(#arrow)}
+      .flow-hot{fill:none;stroke:#f04b23;stroke-opacity:.8;stroke-width:1.4;stroke-dasharray:6 5;marker-end:url(#arrow-hot)}
+      .badge{font-family:"SFMono-Regular",Menlo,monospace;font-size:10px;fill:#f04b23;letter-spacing:.6px}
+    </style>
+  </defs>
+
+  <rect width="1600" height="1260" fill="#f7f3e9"/>
+  <g opacity=".32" stroke="#171512" stroke-opacity=".10">
+    <path d="M0 80H1600M0 160H1600M0 240H1600M0 320H1600M0 400H1600M0 480H1600M0 560H1600M0 640H1600M0 720H1600M0 800H1600M0 880H1600M0 960H1600M0 1040H1600M0 1120H1600M0 1200H1600"/>
+    <path d="M80 0V1260M160 0V1260M240 0V1260M320 0V1260M400 0V1260M480 0V1260M560 0V1260M640 0V1260M720 0V1260M800 0V1260M880 0V1260M960 0V1260M1040 0V1260M1120 0V1260M1200 0V1260M1280 0V1260M1360 0V1260M1440 0V1260M1520 0V1260"/>
+  </g>
+
+  <text x="40" y="66" class="title">NeuroLens <tspan fill="#f04b23">/</tspan> 多模态 RAG</text>
+  <text x="42" y="96" class="subtitle">图表级证据检索 → 受约束回答 → 引用 / 拒答 / 粒度守卫</text>
+  <text x="42" y="120" class="mono">6 篇论文 · 34 条 figure · 23 张脑图 · 15 道题 · context 34/34 · OCR 34/34 · panels 5/34</text>
+
+  <!-- 01 OFFLINE -->
+  <rect x="40" y="150" width="700" height="800" rx="2" fill="#fffaf0" stroke="#171512" stroke-opacity=".18"/>
+  <text x="68" y="184" class="panel-title">01 / 离线：证据库与索引</text>
+  <text x="68" y="204" class="small">论文和图像先解析，再补齐 context、OCR 和 panel。</text>
+
+  <text x="68" y="240" class="section">① 两种原始输入</text>
+  <rect x="68" y="254" width="290" height="72" class="box"/>
+  <text x="84" y="282" class="label">论文全文 XML（文本）</text>
+  <text x="84" y="302" class="small">PMC OA · JATS · 6 篇</text>
+
+  <rect x="388" y="254" width="290" height="72" class="box"/>
+  <text x="404" y="282" class="label">图表原图（图像）</text>
+  <text x="404" y="302" class="small">PMC S3 · 34 张图片</text>
+
+  <text x="68" y="356" class="section">② 解析与增强</text>
+  <rect x="68" y="370" width="290" height="86" class="box"/>
+  <text x="84" y="398" class="label">JATS 解析 + context</text>
+  <text x="84" y="418" class="small">figure ID · caption · 正文段落</text>
+  <text x="84" y="436" class="small">结果段前后各取一段</text>
+
+  <rect x="388" y="370" width="290" height="86" class="box"/>
+  <text x="404" y="398" class="label">OCR + panel crops</text>
+  <text x="404" y="418" class="small">OCR 文本 · bbox · panel PNG</text>
+  <text x="404" y="436" class="small">仅裁剪规则 A/B/C 网格</text>
+
+  <text x="68" y="486" class="section">③ 对齐成 figure 清单</text>
+  <rect x="198" y="500" width="360" height="92" class="box-hot"/>
+  <text x="214" y="528" class="label">Figure 清单（对齐后）</text>
+  <text x="214" y="549" class="small">caption + context + OCR + panels</text>
+  <text x="214" y="568" class="small">34 条记录 · 23 张脑图 · 按 figure_id 对齐</text>
+
+  <text x="68" y="622" class="section">④ 两种索引</text>
+  <rect x="68" y="636" width="290" height="78" class="box"/>
+  <text x="84" y="664" class="label">SigLIP 向量</text>
+  <text x="84" y="684" class="small">image + caption · 768 维</text>
+
+  <rect x="388" y="636" width="290" height="78" class="box"/>
+  <text x="404" y="664" class="label">BM25 索引</text>
+  <text x="404" y="684" class="small">caption + context + OCR</text>
+
+  <text x="68" y="748" class="section">评估旁路 / 独立人工标注</text>
+  <rect x="198" y="762" width="360" height="76" fill="#fffaf0" stroke="#f04b23" stroke-opacity=".55" stroke-dasharray="5 4"/>
+  <text x="214" y="788" class="label">15 道题 + gold figure ID</text>
+  <text x="214" y="808" class="small">与索引并列；不参与建库/检索</text>
+
+  <!-- offline arrows: centered -->
+  <path d="M213 326 V370" class="flow"/>
+  <path d="M533 326 V370" class="flow"/>
+  <path d="M213 456 V500" class="flow"/>
+  <path d="M533 456 V500" class="flow"/>
+  <path d="M378 592 V612 H213 V636" class="flow"/>
+  <path d="M378 592 V612 H533 V636" class="flow"/>
+
+  <!-- 02 ONLINE -->
+  <rect x="764" y="150" width="796" height="800" rx="2" fill="#fffaf0" stroke="#171512" stroke-opacity=".18"/>
+  <text x="792" y="184" class="panel-title">02 / 在线：检索、组装、回答</text>
+  <text x="792" y="204" class="small">使用离线索引；模型只看到检索出的证据包。</text>
+
+  <text x="792" y="240" class="section">① 查询</text>
+  <rect x="792" y="254" width="220" height="66" class="box"/>
+  <text x="808" y="282" class="label">用户问题</text>
+  <text x="808" y="302" class="small">自然语言问题</text>
+
+  <rect x="1130" y="254" width="400" height="66" class="box"/>
+  <text x="1146" y="282" class="label">SigLIP 文本编码</text>
+  <text x="1146" y="302" class="small">query embedding</text>
+
+  <text x="792" y="350" class="section">② 两路召回</text>
+  <rect x="792" y="364" width="220" height="66" class="box"/>
+  <text x="808" y="392" class="label">BM25 分数</text>
+  <text x="808" y="412" class="small">caption + context + OCR</text>
+
+  <rect x="1130" y="364" width="400" height="66" class="box"/>
+  <text x="1146" y="392" class="label">图像相似度</text>
+  <text x="1146" y="412" class="small">cos(query, figure)</text>
+
+  <text x="792" y="460" class="section">③ 融合排序</text>
+  <rect x="792" y="474" width="738" height="70" class="box-hot"/>
+  <text x="808" y="502" class="label">Hybrid top-5</text>
+  <text x="808" y="523" class="small">min-max 归一化：α·图像 + (1−α)·BM25</text>
+
+  <text x="792" y="574" class="section">④ 组装证据</text>
+  <rect x="792" y="588" width="738" height="76" class="box"/>
+  <text x="808" y="616" class="label">Evidence package</text>
+  <text x="808" y="636" class="small">top-5 图片或 panel + caption + context</text>
+  <text x="808" y="654" class="small">+ OCR + paper metadata</text>
+
+  <text x="792" y="678" class="section">⑤ 受约束生成</text>
+  <rect x="792" y="692" width="738" height="72" class="box-dark"/>
+  <text x="808" y="720" class="label-light">Qwen3-VL-Plus · Prompt V3</text>
+  <text x="808" y="740" class="small-light">只基于证据 · 精确 [FIG:...] · 部分支持也显式标注</text>
+
+  <text x="792" y="780" class="section">⑥ 粒度守卫</text>
+  <rect x="792" y="794" width="738" height="56" class="box-hot"/>
+  <text x="808" y="819" class="label">Lobe-level guardrail</text>
+  <text x="808" y="837" class="small">细分脑区 → 上级大区；每次重写写入 guardrail_flags</text>
+
+  <text x="792" y="864" class="section">⑦ 输出</text>
+  <rect x="792" y="878" width="738" height="34" class="box"/>
+  <text x="808" y="899" class="small">answer + cited_figure_ids + refused + guardrail_flags + latency</text>
+
+  <!-- online arrows: centered -->
+  <path d="M1012 287 H1130" class="flow"/>
+  <path d="M902 320 V364" class="flow"/>
+  <path d="M1330 320 V364" class="flow"/>
+  <path d="M902 430 V474" class="flow"/>
+  <path d="M1330 430 V474" class="flow"/>
+  <path d="M1161 544 V588" class="flow"/>
+  <path d="M1161 664 V692" class="flow"/>
+  <path d="M1161 764 V794" class="flow"/>
+  <path d="M1161 850 V878" class="flow"/>
+
+  <!-- 03 EVALUATION -->
+  <rect x="40" y="974" width="1520" height="246" fill="#fffaf0" stroke="#171512" stroke-opacity=".18"/>
+  <text x="68" y="1008" class="panel-title">03 / 评估：把三类问题拆开</text>
+  <text x="68" y="1028" class="small">自动指标不等于答案正确率；人工评审仍未完成。</text>
+
+  <rect x="68" y="1050" width="460" height="150" class="box"/>
+  <text x="84" y="1078" class="badge">A / 自动指标 + 覆盖率</text>
+  <text x="84" y="1104" class="label">检索与格式</text>
+  <text x="84" y="1126" class="small">Recall@5 · citation precision/recall</text>
+  <text x="84" y="1146" class="small">abstention · latency · guardrail rewrites</text>
+  <text x="84" y="1174" class="small">context 34/34 · OCR 34/34 · panels 5/34</text>
+
+  <rect x="550" y="1050" width="430" height="150" class="box"/>
+  <text x="566" y="1078" class="badge">B / ORACLE 诊断</text>
+  <text x="566" y="1104" class="label">绕过检索</text>
+  <text x="566" y="1126" class="small">直接把 gold figure 给 VLM</text>
+  <text x="566" y="1146" class="small">区分：检索错误 vs 读图/推理错误</text>
+
+  <rect x="1008" y="1050" width="520" height="150" class="box-hot"/>
+  <text x="1024" y="1078" class="badge">C / 人工评审</text>
+  <text x="1024" y="1104" class="label">答案质量</text>
+  <text x="1024" y="1126" class="small">correctness：wrong / partial / correct</text>
+  <text x="1024" y="1146" class="small">citation support · refusal appropriateness</text>
+
+  <!-- straight evaluation arrows -->
+  <path d="M378 838 V1050" class="flow-hot"/>
+  <path d="M1161 912 V1050" class="flow-hot"/>
+  <text x="390" y="884" class="badge">gold figures</text>
+  <text x="1175" y="980" class="badge">answers</text>
+</svg>

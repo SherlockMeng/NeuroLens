@@ -1,0 +1,808 @@
+{
+  "summary": {
+    "retriever": "bm25_text_only",
+    "figures": 34,
+    "questions": 15,
+    "answerable": 12,
+    "recall_at_1": 0.5833333333333334,
+    "recall_at_5": 0.9166666666666666,
+    "recall_at_10": 1.0
+  },
+  "results": [
+    {
+      "qid": "er_001",
+      "question": "In PMC13046165, what is Gradient 1, and what shift along it is associated with better reappraisal success?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13046165_fig_2",
+        "PMC13046165_fig_3"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13046165_fig_3",
+          "score": 15.521484034945507
+        },
+        {
+          "figure_id": "PMC13046165_fig_4",
+          "score": 15.445667102373719
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 12.821134529604084
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 11.199391548616681
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 9.924916092778318
+        },
+        {
+          "figure_id": "PMC13279810_fig_3",
+          "score": 9.801180263136311
+        },
+        {
+          "figure_id": "PMC13279810_fig_1",
+          "score": 8.392603050379629
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 7.350192557510319
+        },
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 6.908432017881248
+        },
+        {
+          "figure_id": "PMC13644732_fig_1",
+          "score": 6.396387306408436
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_002",
+      "question": "In PMC13382390, which brain regions were preferentially recruited during scaffolded reappraisal relative to looking at negative images?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13382390_fig_3"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13382390_fig_4",
+          "score": 18.948408704152445
+        },
+        {
+          "figure_id": "PMC13382390_fig_3",
+          "score": 13.943068092388554
+        },
+        {
+          "figure_id": "PMC13382390_fig_2",
+          "score": 9.548360664098402
+        },
+        {
+          "figure_id": "PMC13382390_fig_1",
+          "score": 9.233835997360712
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 9.204915890917844
+        },
+        {
+          "figure_id": "PMC13046165_fig_3",
+          "score": 6.545084568860236
+        },
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 6.343620875894532
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 6.192730905537145
+        },
+        {
+          "figure_id": "PMC13650502_fig_8",
+          "score": 5.6306471338912845
+        },
+        {
+          "figure_id": "PMC13650502_fig_7",
+          "score": 5.4626167877736655
+        }
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_003",
+      "question": "In PMC13382390, what neural difference was observed between caregiver-scaffolded and stranger-scaffolded reappraisal?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13382390_fig_4"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13382390_fig_4",
+          "score": 13.365983453744478
+        },
+        {
+          "figure_id": "PMC13382390_fig_2",
+          "score": 12.837299651751206
+        },
+        {
+          "figure_id": "PMC13382390_fig_3",
+          "score": 10.454530662140831
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 5.517965322289449
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 3.9685127431411105
+        },
+        {
+          "figure_id": "PMC13650502_fig_2",
+          "score": 3.8395366270410785
+        },
+        {
+          "figure_id": "PMC13650502_fig_3",
+          "score": 3.829726127695008
+        },
+        {
+          "figure_id": "PMC13650502_fig_4",
+          "score": 3.829726127695008
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 3.6715085631975986
+        },
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 3.5837839139848677
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_004",
+      "question": "In PMC13650502, what did the down-regulation versus look-negative contrast show?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13650502_fig_3"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 6.852780723903239
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 6.654544500400087
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 6.470808400793796
+        },
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 6.285379115637732
+        },
+        {
+          "figure_id": "PMC13650502_fig_6",
+          "score": 5.674003028043559
+        },
+        {
+          "figure_id": "PMC13650502_fig_5",
+          "score": 5.6064715185034135
+        },
+        {
+          "figure_id": "PMC13650502_fig_8",
+          "score": 5.333797599550234
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 5.162810753638586
+        },
+        {
+          "figure_id": "PMC13650502_fig_7",
+          "score": 5.082098508300898
+        },
+        {
+          "figure_id": "PMC13650502_fig_3",
+          "score": 3.9574515345465002
+        }
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_005",
+      "question": "In PMC13650502, what did the exploratory gPPI analysis show during down-regulation?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13650502_fig_7"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13650502_fig_7",
+          "score": 9.838957487025283
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 9.154753073064295
+        },
+        {
+          "figure_id": "PMC13650502_fig_8",
+          "score": 6.462261687745023
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 5.288786437002951
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 5.1313647603335095
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 5.034540819992919
+        },
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 4.781111186953324
+        },
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 3.918352611475634
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 3.8807540696813967
+        },
+        {
+          "figure_id": "PMC13650502_fig_5",
+          "score": 3.8142718404075673
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_006",
+      "question": "In PMC13279810, what did the ReappNeg > LookNeg contrast show in the task-validation analysis?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13279810_fig_2"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 10.681416365217197
+        },
+        {
+          "figure_id": "PMC13279810_fig_1",
+          "score": 9.016269402027518
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 8.680722261152622
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 8.677081626834926
+        },
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 7.91948153626322
+        },
+        {
+          "figure_id": "PMC13279810_fig_3",
+          "score": 7.1258370119449745
+        },
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 5.4946202343025154
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 5.4713193644853
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 5.224621338453649
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 5.170335775869378
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_007",
+      "question": "In PMC13279810, which connectivity analyses were used, and what did they suggest about prefrontal-ACC coordination during reappraisal?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13279810_fig_5",
+        "PMC13279810_fig_6"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 13.493274484420013
+        },
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 11.619201366743635
+        },
+        {
+          "figure_id": "PMC13644732_fig_1",
+          "score": 10.656652939159232
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 7.309972254362746
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 7.238762417603326
+        },
+        {
+          "figure_id": "PMC13650502_fig_2",
+          "score": 6.834573325538385
+        },
+        {
+          "figure_id": "PMC13650502_fig_1",
+          "score": 6.395175084292072
+        },
+        {
+          "figure_id": "PMC13644732_fig_5",
+          "score": 6.012546402439076
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 5.857456598440511
+        },
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 5.798014695657696
+        }
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_008",
+      "question": "In PMC13421894, which patient group showed less activation during stimulus-based processing of negative versus neutral images, and in which networks or regions?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13421894_fig_2",
+        "PMC13421894_fig_3"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 19.786504953960346
+        },
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 14.978273189150732
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 13.456321654546018
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 11.100946016913799
+        },
+        {
+          "figure_id": "PMC13382390_fig_2",
+          "score": 10.979698074696838
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 9.99380695070457
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 9.601080812247247
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 9.589193958076898
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 9.148846510640263
+        },
+        {
+          "figure_id": "PMC13650502_fig_1",
+          "score": 8.335210068839178
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_009",
+      "question": "In PMC13421894, during upregulation of emotions, which groups showed higher activity than frontal lobe epilepsy (FLE) patients in the left default mode network?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13421894_fig_5",
+        "PMC13421894_fig_6"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 35.988151717700546
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 35.901883003581766
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 28.864790033669674
+        },
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 28.420593453421986
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 24.048962358509517
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 9.39797443961213
+        },
+        {
+          "figure_id": "PMC13644732_fig_5",
+          "score": 8.644016595876447
+        },
+        {
+          "figure_id": "PMC13421894_fig_1",
+          "score": 8.324650689281926
+        },
+        {
+          "figure_id": "PMC13644732_fig_4",
+          "score": 8.014629536912851
+        },
+        {
+          "figure_id": "PMC13644732_fig_2",
+          "score": 7.132245782803786
+        }
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_010",
+      "question": "What double dissociation between right temporal lobe epilepsy (rTLE) and frontal lobe epilepsy (FLE) did PMC13421894 report?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13421894_fig_3",
+        "PMC13421894_fig_5"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13421894_fig_3",
+          "score": 27.000462634903613
+        },
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 26.890343892940475
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 25.080062736657403
+        },
+        {
+          "figure_id": "PMC13421894_fig_5",
+          "score": 24.33455683266076
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 23.40276449058971
+        },
+        {
+          "figure_id": "PMC13421894_fig_1",
+          "score": 10.423509023025705
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 4.225238232768131
+        },
+        {
+          "figure_id": "PMC13644732_fig_2",
+          "score": 3.817995548144413
+        },
+        {
+          "figure_id": "PMC13382390_fig_2",
+          "score": 3.3763388665187315
+        },
+        {
+          "figure_id": "PMC13650502_fig_3",
+          "score": 3.322539425390259
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_011",
+      "question": "In PMC13644732, what neural changes did Reappraisal versus React produce in autistic youth, and were there significant group differences?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13644732_fig_2",
+        "PMC13644732_fig_3"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13644732_fig_5",
+          "score": 18.243826983207015
+        },
+        {
+          "figure_id": "PMC13644732_fig_4",
+          "score": 16.113817213409146
+        },
+        {
+          "figure_id": "PMC13644732_fig_2",
+          "score": 16.035272144880985
+        },
+        {
+          "figure_id": "PMC13644732_fig_3",
+          "score": 15.296633462610554
+        },
+        {
+          "figure_id": "PMC13644732_fig_1",
+          "score": 11.718951845210237
+        },
+        {
+          "figure_id": "PMC13421894_fig_6",
+          "score": 7.449439602066718
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 6.3042111321788905
+        },
+        {
+          "figure_id": "PMC13421894_fig_4",
+          "score": 5.938281612145133
+        },
+        {
+          "figure_id": "PMC13421894_fig_2",
+          "score": 5.871780794512729
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 5.572430597772798
+        }
+      ],
+      "recall_at_1": 0.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_012",
+      "question": "In PMC13644732, how was sensory over-responsivity (SOR) related to neural changes during reappraisal in autistic youth?",
+      "answerable": true,
+      "gold_figure_ids": [
+        "PMC13644732_fig_5"
+      ],
+      "top10": [
+        {
+          "figure_id": "PMC13644732_fig_5",
+          "score": 21.66843043139585
+        },
+        {
+          "figure_id": "PMC13644732_fig_4",
+          "score": 13.995399835581733
+        },
+        {
+          "figure_id": "PMC13644732_fig_1",
+          "score": 12.13219780464435
+        },
+        {
+          "figure_id": "PMC13644732_fig_2",
+          "score": 9.936150745269623
+        },
+        {
+          "figure_id": "PMC13644732_fig_3",
+          "score": 9.535291536754887
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 8.373350572399005
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 5.769663498290233
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 5.414778884446619
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 4.824875565053499
+        },
+        {
+          "figure_id": "PMC13046165_fig_3",
+          "score": 4.768666713329968
+        }
+      ],
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0
+    },
+    {
+      "qid": "er_013",
+      "question": "Is there evidence in this corpus that a specific genetic polymorphism such as 5-HTTLPR predicts reappraisal success?",
+      "answerable": false,
+      "gold_figure_ids": [],
+      "top10": [
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 12.549250883375226
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 11.503571315502072
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 10.960647292461996
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 9.291346045459408
+        },
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 8.517005093813458
+        },
+        {
+          "figure_id": "PMC13644732_fig_4",
+          "score": 7.162219621742144
+        },
+        {
+          "figure_id": "PMC13046165_fig_3",
+          "score": 6.580829530507964
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 6.512546315526037
+        },
+        {
+          "figure_id": "PMC13046165_fig_4",
+          "score": 5.972266836780717
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 5.714858480882395
+        }
+      ],
+      "recall_at_1": null,
+      "recall_at_5": null,
+      "recall_at_10": null
+    },
+    {
+      "qid": "er_014",
+      "question": "Does this corpus establish amygdala down-regulation as a clinically validated biomarker for depression?",
+      "answerable": false,
+      "gold_figure_ids": [],
+      "top10": [
+        {
+          "figure_id": "PMC13279810_fig_4",
+          "score": 5.057346274422691
+        },
+        {
+          "figure_id": "PMC13279810_fig_6",
+          "score": 4.803700898606782
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 4.6159155134854215
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 4.606316848995546
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 4.537371032665631
+        },
+        {
+          "figure_id": "PMC13279810_fig_5",
+          "score": 4.054326374836073
+        },
+        {
+          "figure_id": "PMC13279810_fig_3",
+          "score": 3.315248650405227
+        },
+        {
+          "figure_id": "PMC13382390_fig_4",
+          "score": 2.2699367732976037
+        },
+        {
+          "figure_id": "PMC13279810_fig_2",
+          "score": 2.1919415031727003
+        },
+        {
+          "figure_id": "PMC13046165_fig_4",
+          "score": 2.081458408004279
+        }
+      ],
+      "recall_at_1": null,
+      "recall_at_5": null,
+      "recall_at_10": null
+    },
+    {
+      "qid": "er_015",
+      "question": "Which study in this corpus directly compares psilocybin-assisted therapy with cognitive reappraisal training?",
+      "answerable": false,
+      "gold_figure_ids": [],
+      "top10": [
+        {
+          "figure_id": "PMC13644732_fig_1",
+          "score": 6.281575391665705
+        },
+        {
+          "figure_id": "PMC13279810_fig_3",
+          "score": 5.5676111059464475
+        },
+        {
+          "figure_id": "PMC13279810_fig_1",
+          "score": 5.346366043102034
+        },
+        {
+          "figure_id": "PMC13046165_fig_1",
+          "score": 4.6989871244385375
+        },
+        {
+          "figure_id": "PMC13644732_fig_5",
+          "score": 4.471986125384049
+        },
+        {
+          "figure_id": "PMC13382390_fig_5",
+          "score": 4.426314331180059
+        },
+        {
+          "figure_id": "PMC13046165_fig_2",
+          "score": 4.092723554591897
+        },
+        {
+          "figure_id": "PMC13046165_fig_3",
+          "score": 3.5165821715921926
+        },
+        {
+          "figure_id": "PMC13650502_fig_2",
+          "score": 3.270582033425258
+        },
+        {
+          "figure_id": "PMC13382390_fig_2",
+          "score": 3.1069489149024334
+        }
+      ],
+      "recall_at_1": null,
+      "recall_at_5": null,
+      "recall_at_10": null
+    }
+  ]
+}

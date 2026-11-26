@@ -1,0 +1,9 @@
+{
+  "model": "qwen3-vl-plus",
+  "prompt_version": "v3",
+  "retriever": "oracle_gold_figures",
+  "questions": 12,
+  "refused": 0,
+  "mean_latency_ms": 4958.406402680946,
+  "answer_correctness": "pending human/expert review"
+}

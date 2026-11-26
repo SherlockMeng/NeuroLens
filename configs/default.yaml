@@ -1,0 +1,47 @@
+project:
+  name: neurolens
+  version: "0.1"
+  # Narrow v0. Change only if the 30-50 paper corpus cannot be built.
+  subtopic: "fMRI of cognitive reappraisal and emotion regulation"
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  index_dir: data/index
+  eval_dir: data/eval
+
+ingest:
+  source: pmc_oa
+  xml_dir: data/raw/pmc_xml
+  image_dir: data/raw/pmc_images
+  manifest: data/processed/figures.jsonl
+  max_papers: 50
+  max_figures: 200
+
+models:
+  image_embedder: "google/siglip-base-patch16-224"
+  text_embedder: "BAAI/bge-m3"
+  vlm_provider: "api"          # api | local
+  vlm_model: "qwen3-vl-plus"   # confirm availability in your DashScope account
+  vlm_base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  local_model: "Qwen/Qwen3-VL-8B-Instruct"
+
+retrieval:
+  top_k: 20
+  rerank_k: 5
+  hybrid: true
+  image_weight: 0.6
+  text_weight: 0.4
+
+answer:
+  max_evidence: 5
+  max_caption_chars: 900
+  require_citations: true
+  refuse_if_no_evidence: true
+  temperature: 0.0
+  max_tokens: 700
+
+evaluation:
+  questions: data/eval/questions.jsonl
+  k: 5
+  review_sample: 10
